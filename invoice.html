@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice System </title>
+    <link rel="stylesheet" href="invoice.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+        <div class="input-panel">
+            <h3 style="color: var(--primary-green); margin-top:0;">Customer Information</h3>
+            
+            <input type="text" id="inName" placeholder="Customer Name" class="input-group">
+            <input type="text" id="inAddr" placeholder="Address" class="input-group">
+            <input type="text" id="inPhone" placeholder="Phone" class="input-group">
+
+            <hr>
+
+            <h3 style="color: var(--primary-green);">Add Items</h3>
+            <input type="text" id="pName" placeholder="Item Name" class="input-group">
+            <input type="number" id="pQty" placeholder="Qty" class="input-group">
+            <input type="number" id="pPrice" placeholder="Unit Price" class="input-group">
+
+            <button class="btn-add" id="addBtn" onclick="processItem()">Add To Invoice</button>
+            <button class="btn-clear" onclick="resetForm()">Reset All Data</button>
+        </div>
+        <div class="invoice-preview">
+            <div class="header-selection">
+                
+            </div>
+            <h1 style="color: var(--primary-green)";>“Plant and Fruit Shop”</h1>
+
+            <div class="datetime-box">
+                Date: <span id="vDate">---</span> | Time: <span id="vTime">---</span>
+            </div>
+
+            <div class="cust-info-box">
+                <div class="label-row"><span>Name -</span> <label id="vName">---</label></div>
+                <div class="label-row"><span>Address -</span> <label id="vAddr">---</label></div>
+                <div class="label-row"><span>Phone -</span> <label id="vPhone">---</label></div>
+            </div>
+
+            <div class="invoice-content">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 40px;">Del</th>
+                            <th style="width: 30px;">No</th>
+                            <th>Description</th>
+                            <th>Qty</th>
+                            <th>Price</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody id="itemBody"></tbody>
+                    <tfoot id="tableFooter" style="display: none;">
+                        <tr class="total-row">
+                            <td colspan="5" class="total-label">Total (MMK):</td>
+                            <td id="finalTotal">0.00</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <div class="thanks-text">“Thank you for your purchase and support.”</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="invoice.js"></script>
+</body>
+</html>

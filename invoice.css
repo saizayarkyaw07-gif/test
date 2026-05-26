@@ -1,0 +1,172 @@
+ :root {
+     --primary-green: #2e7d32;
+     --invoice-yellow: #fff9c4;
+     --invoice-gold: #fbc02d;
+     --danger-red: #d32f2f;
+ }
+
+ body {
+     font-family: 'Segoe UI', sans-serif;
+     background-color: #f0f2f5;
+     padding: 15px;
+     margin: 0;
+ }
+
+ .main-container {
+     max-width: 750px;
+     margin: auto;
+     display: flex;
+     flex-direction: column;
+     gap: 30px;
+ }
+
+ .input-panel {
+     background: white;
+     padding: 20px;
+     border-radius: 12px;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+ }
+
+ .input-group {
+     margin-bottom: 12px;
+ }
+
+ input {
+     width: 100%;
+     padding: 12px;
+     border: 1px solid #ddd;
+     border-radius: 6px;
+     box-sizing: border-box;
+     font-size: 1rem;
+ }
+ hr{
+    margin: 20px 0; border: 0; border-top: 1px solid #eee;
+ }
+
+ button {
+     cursor: pointer;
+     padding: 12px;
+     border: none;
+     border-radius: 6px;
+     font-weight: bold;
+     width: 100%;
+     font-size: 1rem;
+ }
+
+ .btn-add {
+     background: var(--primary-green);
+     color: white;
+     margin-top: 10px;
+ }
+
+ .btn-clear {
+     background: #eee;
+     color: #333;
+     margin-top: 10px;
+ }
+
+ .invoice-preview {
+     background: white;
+     padding: 25px;
+     border-radius: 8px;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+     border-top: 5px solid var(--primary-green);
+ }
+
+ /* Date & Time Display */
+ .datetime-box {
+     text-align: right;
+     font-size: 0.85rem;
+     color: #555;
+     margin-bottom: 10px;
+     font-weight: bold;
+ }
+
+ .cust-info-box {
+     border: 1.5px solid #90caf9;
+     border-radius: 8px;
+     padding: 15px;
+     margin-bottom: 20px;
+     background: #fff;
+ }
+
+ .label-row {
+     color: #1565c0;
+     font-weight: bold;
+     margin-bottom: 8px;
+     display: flex;
+ }
+
+ .label-row span {
+     width: 90px;
+     color: #64b5f6;
+     font-size: 0.85rem;
+     flex-shrink: 0;
+ }
+
+ .invoice-content {
+     background: linear-gradient(180deg, var(--invoice-yellow) 0%, var(--invoice-gold) 100%);
+     padding: 15px;
+     border-radius: 4px;
+     overflow-x: auto;
+ }
+
+ table {
+     width: 100%;
+     border-collapse: collapse;
+     min-width: 400px;
+ }
+
+ th {
+     background: var(--primary-green);
+     color: white;
+     padding: 10px;
+     border: 1px solid var(--primary-green);
+     font-size: 0.9rem;
+ }
+
+ td {
+     border: 1px solid var(--primary-green);
+     padding: 12px 8px;
+     text-align: center;
+     font-size: 0.9rem;
+     vertical-align: middle;
+ }
+
+ .row-item:hover {
+     background-color: #35064f4d;
+ }
+
+ .del-btn {
+     color: var(--danger-red);
+     font-size: 1.2rem;
+     cursor: pointer;
+     font-weight: bold;
+ }
+
+ .clickable-cell {
+     cursor: pointer;
+ }
+
+ .total-row {
+     font-weight: bold;
+     background: rgba(255, 255, 255, 0.4);
+ }
+
+ .total-label {
+     text-align: right;
+     padding-right: 20px;
+ }
+
+
+
+ .thanks-text {
+     text-align: center;
+     margin-top: 25px;
+     color: var(--primary-green);
+     font-weight: bold;
+     font-size: 1.1rem;
+ }
+ h1{
+    text-align: center;
+ }
