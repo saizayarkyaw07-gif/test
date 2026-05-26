@@ -1,7 +1,7 @@
 let basket = [];
 let activeEdit = -1;
 const savedBasket =
-JSON.parse(localStorage.getItem("invoiceData"));
+    JSON.parse(localStorage.getItem("invoiceData"));
 
 if (savedBasket) {
     basket = savedBasket;
@@ -64,9 +64,9 @@ function refreshTable() {
         document.getElementById('tableFooter').style.display = "none";
     }
     localStorage.setItem(
-   "invoiceData",
-   JSON.stringify(basket)
-);
+        "invoiceData",
+        JSON.stringify(basket)
+    );
 }
 
 function editEntry(i) {
